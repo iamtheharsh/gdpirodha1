@@ -1,0 +1,12 @@
+# Ignore HTML files except index.html
+*.html
+!index.html
+
+# Ignore Python files
+*.py
+
+# Ignore common OS and editor files
+.DS_Store
+Thumbs.db
+*.tmp
+*.temp
